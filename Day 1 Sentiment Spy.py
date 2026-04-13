@@ -2,7 +2,7 @@ import colorama
 from colorama import Fore, Style
 from textblob import TextBlob
 
-# Initialize colorama for colored output      Vija
+# Initialize colorama for colored output      
 colorama.init()
 
 # Emojis for the start of the program
